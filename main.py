@@ -15,11 +15,11 @@ html_content = """
 """
 
 # Create index.html
-with open('index.html', 'w') as f:
+with open('.dist/index.html', 'w') as f:
     f.write(html_content)
 
 # Create additional pages if needed
-pages = ['about.html', 'contact.html']
+pages = ['.dist/about.html', '.dist/contact.html']
 for page in pages:
     with open(page, 'w') as f:
         f.write(html_content.replace('Hello from GitHub Pages!', f'Welcome to {page[:-5].upper()} Page'))
