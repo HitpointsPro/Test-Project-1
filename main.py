@@ -15,6 +15,7 @@ html_content = """
 """
 
 # Create index.html
+os.makedirs('.dist', exist_ok=True)
 with open('.dist/index.html', 'w') as f:
     f.write(html_content)
 
